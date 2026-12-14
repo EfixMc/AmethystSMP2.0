@@ -1,0 +1,143 @@
+
+/* ALAPBEÁLLÍTÁSOK */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10091c;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* FŐCÍM */
+
+h1 {
+    color: #c084fc;
+    font-size: 45px;
+    margin-top: 100px;
+}
+
+/* BEMUTATKOZÓ SZÖVEG */
+
+p {
+    color: #d8c5ef;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+/* FELSŐ NAVIGÁCIÓ */
+
+header {
+    background: #1b102b;
+    padding: 22px;
+    border-bottom: 2px solid #a855f7;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+
+nav a {
+    color: #e9d5ff;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+nav a:visited {
+    color: #e9d5ff;
+}
+
+nav a:active {
+    color: #c084fc;
+}
+
+/* FŐOLDALI RÉSZ */
+
+.hero {
+    padding: 120px 20px;
+background:
+    radial-gradient(circle at 30% 40%, #6b21a8, transparent 40%),
+    radial-gradient(circle at 70% 60%, #581c87, transparent 45%),
+    linear-gradient(135deg, #1a0b2e, #10091c);
+
+    border-bottom: 2px solid #a855f7;
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.2);
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #e9d5ff;
+    text-shadow:
+        0 0 10px #a855f7,
+        0 0 25px #9333ea,
+        0 0 45px #7e22ce;
+    margin-top: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 25px auto;
+    line-height: 1.7;
+}
+/* CUSTOM EFFECTEK SZEKCIÓ */
+
+.content-section {
+    padding: 80px 20px;
+    background: #1b102b;
+}
+
+.content-section h2 {
+    color: #d8b4fe;
+    font-size: 38px;
+    text-shadow: 0 0 15px #9333ea;
+    margin-bottom: 25px;
+}
+
+.content-section p {
+    color: #e9d5ff;
+    font-size: 19px;
+    line-height: 1.7;
+}
+.effect-image {
+    width: 900px;
+    height: 900px;
+    object-fit: contain;
+    margin: 25px auto;
+    display: block;
+    filter: drop-shadow(0 0 15px #a855f7);
+}
+.content-section h3 {
+    color: #c084fc;
+    font-size: 30px;
+    margin-top: 70px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px #9333ea;
+}
+.discord-image-link {
+    width: 60%;
+    max-width: 650px;
+    margin: 35px auto;
+}
+
+.discord-image {
+    width: 400px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+    filter: drop-shadow(0 0 25px #9333ea);
+    transition: 0.3s;
+}
